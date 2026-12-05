@@ -1,0 +1,257 @@
+*, body::before, body::after{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'fullstyle';
+    /* border: 1px solid ; */
+}
+
+@font-face {
+    font-family: 'fullstyle';
+    src: url(/src/assest/font/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+body {
+    background: linear-gradient(135deg, #000000fe, #0a1b65, #0000d8);
+}
+
+/* strat-header */
+header nav{
+    background-color: rgba(8, 8, 8, 0.535);
+    border-bottom:2px solid #0202e7;
+    width: 100%;
+}
+
+header ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    list-style-type: none;
+}
+
+header a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+
+header .search{
+    width: 500px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding: 10px 20px;
+    margin: 5px 20px;
+    border-radius: 45px;
+}
+header .search,input{
+    background-color: #f3dde4;
+}
+
+header input{
+    outline: none;
+    border: none;
+    font-size: 1rem;
+}
+
+header input::placeholder{
+    color: #292929;
+}   
+
+header img{
+    border-radius: 54px;
+    margin: 0px 10px;
+    color: black;
+    width: 2rem;
+    height: 2rem;
+}
+
+header a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header li{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+/* end-header */
+/* start-main */
+    /* start-thing */
+main .thing{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 30px;
+    padding: 20px;
+}
+
+main .thing .box-hblock{
+    box-shadow: 0px 0px 8px 2px #d1d1f385;
+    background-color: #f4f4f41f;
+    border-radius: 30px;
+    padding: 30px;
+    transition: transform 1s linear;
+}
+
+main .thing .box-hblock:hover{
+    transform: scale(1.2);
+    background-color: #f4f4f443;
+}
+
+main .thing img{
+    width: 130px;
+    height: 80px;
+    background-position: cover;
+}
+
+main .box-hblock h3{
+    color: #f4f4f4;
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+/* end-thing */
+/* strat-offer */
+main .offer{
+    background-color: #ffffff17;
+    color: white;
+    margin: 25px;
+    padding: 10px;
+    border: 1px solid;
+}
+
+
+main .offer .box-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px; 
+}
+
+main .offer .box-hblock img{
+    width: 50px;
+    height: 100px;
+    padding: 5px;
+    margin: 10px;
+}
+
+main .offer .width-offer img{
+    width: 1200px;
+    height: 300px;
+    padding: 5px;
+    margin: 10px;
+}
+/* end-offer */
+/* start-order */
+main .order-style .content{
+    border: 1px solid #acff2f00;
+    margin: 25px;
+    border-radius: 20px;
+    background-color: #0000001a;
+}
+main .order-style .content:hover{
+    background-color: #0000004b;
+}
+
+main .order-style .box-row{
+    border: 3px solid #f0e6e652;
+    border-radius: 30px;
+    background-color: #ffffff12;
+    text-align: center;
+    align-content: center;
+    width: 200px;
+    height: 350px;
+    margin: 25px 10px;
+    transition: transform 0.1s linear;
+}
+
+main .order-style .box-row:hover{
+    background-color: #00000083;
+    transform: scale(1.1) translateY(-20px);
+    box-shadow: 0px 0px 15px #fffdfd;
+}
+
+main .row p{
+    color: white ;
+}
+
+main .order-style img{
+    width: 100%;
+}
+
+main .order-style a{
+    width: 100%;
+    display: block;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 10px;
+}
+
+main .row{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* end-order */
+/* start-button */
+main .box-button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .box-button div{
+    width: 200px;
+    height: 40px;
+    margin: 20px 0px;
+    background-color: rgba(137, 43, 226, 0.508);
+    border-radius: 45px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .box-button button{
+    background-color: #00000000;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main .box-button img{
+    width: 25px;
+    height: 25px;
+}
+
+main .box-button p{
+    background-color: #00000000;
+    margin-right: 10px;
+    text-align: center;
+    align-content: center;
+}
+/* end-button */
+/* end-main */
+
+footer, .p{
+    background-color: #00000045;
+    color: white;
+    width: 100%;
+    height: 50px;
+    text-align: start;
+    align-content: center;
+}
+
+footer p{
+    padding-left: 20px;
+}
+/* end-footer */

@@ -1,0 +1,905 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+}
+
+body{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* <!-- start-header --> */
+header{
+    margin-top: 20px;
+    width: 95%;
+}
+
+header .header_column{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+@font-face {
+    font-family: fac;
+    src: url('/src/assect/font/Poppins/Poppins-Bold.ttf');
+}
+
+header h2 {
+    font-family: fac;
+    font-size: 30px;
+}
+
+.logo{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-right: auto;
+}
+
+.logo svg{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+header ul{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap:30px;
+}
+
+header .header_column nav img{
+    display: none;
+}
+
+header .bit{
+    background-color: #000000;
+    color: #FEFEFE;
+    width: 134px;
+    height: 62px;
+    border-radius: 7px;
+    display: block;
+    text-align: center;
+    align-content: center;
+}
+
+@font-face {
+    font-family: faca;
+    src: url("/src/assect/font/Poppins/Poppins-Medium.ttf");
+}
+
+header a {
+    color: #000000;
+    font-family: faca;
+    font-size: 18px;
+}
+
+header .content {
+    margin-top: 30px;
+    width: 100%;
+    height: 780px;
+    border-radius: 59px;
+    background-color: rgba(244, 246, 245, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    z-index: 0;
+}
+
+@font-face {
+    font-family: face;
+    src: url("/src/assect/font/Poppins/Poppins-Bold.ttf");
+}
+
+header .content h1 {
+    display: inline-block;
+    font-family: face;
+    font-size: 80px;
+    margin-left: 80px;
+}
+
+header .content .col-1 {
+    position: relative;
+}
+
+header .content .font_box_1 {
+    display: inline-block;
+    width: 360px;
+    height: 90px;
+    background-color:rgba(255, 255, 255, 1);
+    margin-left: 20px;
+    position: absolute;
+    left: 40px; 
+    top: 10px;
+    z-index: 1;
+    transform: rotateZ(-2deg);
+}
+
+header .content .font_box_2 {
+    position: relative;
+    z-index: 2;
+}
+
+header .content .font_box_3 {
+    display: inline-block;
+    width: 400px;
+    height: 90px;
+    background-color: rgba(235, 217, 107, 1);
+    margin-left: 20px;
+    position: absolute;
+    left: 40px; 
+    top: 260px;
+    z-index: 1;
+    transform: rotateZ(-2deg);
+}
+
+@font-face {
+    font-family: facf;
+    src: url(/src/assect/font/Poppins/Poppins-Light.ttf);
+}
+
+header .content p {
+    font-family: facf;
+    font-weight: 900;
+    margin-left: 80px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+header .content .bit1 {
+    width: 221px;
+    margin: 40px 0 80px 80px;
+}
+
+
+header .content .col-2 {
+    background-image: url(/src/assect/image/f806.png);
+    width: 900px;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: 150%;
+    background-position: bottom;
+    position: relative;
+}
+
+header .content .star {
+    position: absolute;
+    top: 80px;
+    left: 0px;
+}
+
+header .content .star_1 {
+    position: absolute;
+    top: 100px;
+    left: 670px;
+}
+
+header .content .star_1 svg{
+    width: 40px;
+    height: 40px;
+}
+
+header .content .star_2 {
+    position: absolute;
+    top: 650px;
+    left: 160px;
+}
+
+header .content .star_2 svg{
+    width: 40px;
+    height: 40px;
+}
+
+header .content .star_3 {
+    position: absolute;
+    top: 700px;
+    left: 770px;
+}
+
+header .content .star_3 svg{
+    width: 40px;
+    height: 40px;
+}
+/* <!-- end-header --> */
+
+
+
+/* <!-- start-main --> */
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+main section .content-1 {
+    margin: 100px 0 0 0;
+    width: 100%;
+    height: 150px;
+    background-color: rgba(235, 217, 107, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section .content-1 svg{
+    width: 95%;
+    height: 100%;
+}
+
+main section .content-2 {
+    margin: 100px 0 100px 30px;
+    display: block;
+    width: 95%;
+}
+
+main section .content-2 .box_content_content {
+    width: 450px;
+}
+
+main section .content-2 .row-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main section .content-2 h1 {
+    font-family: face;
+    font-size: 40px;
+}
+
+main section .content-2 .row-1 {
+    position: relative;
+    margin-bottom: 60px;
+}
+
+main section .content-2 .box_content-2 svg{
+    position: absolute;
+    top: 25px;
+    left: 125px;
+    z-index: -1;
+}
+
+main section .content-2 .row-2 .img_hooies {
+    background-image: url(/src/assect/image/Hoodies.png);
+    width: 450px;
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center right -100px;
+    border-radius: 20px;
+}
+
+main  section .content-2 .row-2 .img_coats {
+    background-image: url(/src/assect/image/Coats.png);
+    width: 450px;
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center right -300px;
+    border-radius: 20px;
+}
+
+main  section .content-2 .row-2 .img_tees {
+    background-image: url(/src/assect/image/Tees.png);
+    width: 450px;
+    height: 600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center right -200px;
+    border-radius: 20px;
+}
+
+@font-face {
+    font-family: f;
+    src: url(/src/assect/font/Poppins/Poppins-Regular.ttf);
+}
+
+main section .content-2 .row-2 h4 {
+    font-family: f;
+    font-size: 17px;
+}
+
+main section .content-2 .row-2 p {
+    font-family: f;
+    font-size: 12px;
+    color: rgba(127, 127, 127, 1);
+}
+
+main section .content-2 .row-2 svg {
+    width: 20px;
+    height: 20px;
+}
+
+main section .content-2 .row-img {
+    margin-bottom: 20px;
+}
+
+main section .content-2 .row-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main section {
+    width: 100%;
+}
+
+main section .content-3 {
+    margin-bottom: 100px;
+    width: 100%;
+    height: 695px;
+
+    background:
+        linear-gradient(to right, rgba(36, 34, 15, 0) 40%, rgba(233, 202, 72, 1) 50%),
+        url("/src/assect/image/salenow.png");
+
+    background-repeat: no-repeat, no-repeat;
+    background-size: cover, 70%;
+    background-position: center , left;
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+
+    position: relative;
+}
+
+main section .content-3 .star_4 {
+    position: absolute;
+    top: 200px;
+    left: 250px;
+    transform: rotateZ(-20deg);
+}
+
+main section .content-3 .star_5 {
+    position: absolute;
+    top: 450px;
+    left: 280px;
+    transform: rotateZ(-17deg);
+    z-index: 1;
+}
+
+main section .content-3 .star_6 {
+    position: absolute;
+    top: 100px;
+    left: 690px;
+    transform: rotateZ(-10deg);
+}
+
+main section .content-3 .star_7 {
+    position: absolute;
+    top: 550px;
+    left: 710px;
+    transform: rotateZ(-15deg);
+}
+
+main section .content-3 .font_payday {
+    width: 600px;
+    height: 100%;
+}
+main section .content-3 .font_payday h1 {
+    font-family: face;
+    font-size: 70px;
+    font-weight: 900;
+    position: relative;
+    z-index: 2;
+    margin-bottom:50px ;
+}
+
+main section .content-3 .font_payday h1 .box_fonts {
+    position: absolute;
+    width: 350px;
+    height: 80px;
+    background-color: rgba(255, 255, 255, 1);
+    top: 10px;
+    left: -15px;
+    transform: rotateZ(-2deg);
+    z-index: -1;
+}
+
+main section .content-3 .font_payday p {
+    font-family: f;
+    font-size: 20px;
+    font-weight: 500;
+    position: relative;
+    z-index: 2;
+}
+
+main section .content-3 .font_payday h4 {
+    font-family: f;
+    font-size: 20px;
+    margin-top: 50px;
+    position: relative;
+    z-index: 2;
+}
+
+main section .content-3 .font_payday .bit {
+    background-color: #000000;
+    color: #FEFEFE;
+    width: 194px;
+    height: 62px;
+    border-radius: 7px;
+    display: block;
+    text-align: center;
+    align-content: center;
+    margin-top: 50px;
+    font-family: faca;
+}
+
+main section .content-4 {
+    width: 100%;
+    padding: 30px;
+    position: relative;
+}
+
+main section .content-4 .box_content-2 {
+    width: 86px;
+    position: absolute;
+    top: 55px;
+    left: 270px;
+    z-index: -1 ;
+}
+
+main section .content-4 h1 {
+    font-family: face;
+    font-size: 40px;
+    margin-bottom: 100px;
+}
+
+main section .content-4 .content-4-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+main section .content-4 .content-4-1 .row-img .img_Trending {
+    width: 685px;
+    height: 500px;
+    background-image: url(/src/assect/image/Trending.png);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+main section .content-4 .content-4-1 .img_All_under {
+    width: 685px;
+    height: 500px;
+    background-image: url(/src/assect/image/All_Under.png);
+    background-size: cover;
+    border-radius: 20px;
+}
+
+main section .content-4 .content-4-1 .row-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+main section .content-4 .content-4-1 .row-p h4 {
+    font-family: f;
+    font-size: 17px;
+}
+
+main section .content-4 .content-4-1 .row-p p {
+    font-family: f;
+    font-size: 12px;
+    color: rgba(127, 127, 127, 1);
+}
+
+main  section .content-5 {
+    margin-bottom: 100px;
+    width: 100%;
+    height: 695px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+main section .content-5 .row-1 .img {
+    margin: 0 0 0 80px;
+}
+
+main section .content-5 .row-1 .img img {
+    width: 150px;
+    height: 50px;
+}
+
+main section .content-5 .row-1 h1 {
+    font-family: face;
+    font-size: 50px;
+    margin: 20px 80px;
+}
+
+main section .content-5 .row-1 p {
+    font-family: f;
+    font-size: 12px;
+    color: rgba(127, 127, 127, 1);
+    margin: 20px 0 40px 80px;
+}
+
+main section .content-5 .row-2 {
+    position: relative;
+}
+
+main section .content-5 .row-2 .box1 {
+    width: 500px;
+    height: 500px;
+    border: 3px solid #efeceb;
+    border-radius: 360px;
+    margin: 0 120px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section .content-5 .row-2 .box2 {
+    width: 450px;
+    height: 450px;
+    border: 3px solid #efeceb;
+    border-radius: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section .content-5 .row-2 .box3 {
+    width: 400px;
+    height: 400px;
+    border: 3px solid #efeceb;
+    border-radius: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section .content-5 .row-2 .botton1 {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(235, 217, 107, 1);
+    border-radius: 360px;
+    position: absolute;
+    top: 50px;
+    right: 100px;
+}
+
+main section .content-5 .row-2 .botton2 {
+    width: 34px;
+    height: 34px;
+    background-color: rgba(235, 217, 107, 1);
+    border-radius: 360px;
+    position: absolute;
+    bottom: -30px;
+    left: -50px;
+}
+
+main section .content-5 .row-2 .botton3 {
+    width: 22px;
+    height: 22px;
+    background-color: rgba(137, 128, 122, 1);
+    border-radius: 360px;
+    position: absolute;
+    top: 50px;
+    left: 0px;
+}
+
+main section .content-5 .row-2 .botton4 {
+    width: 17px;
+    height: 17px;
+    background-color: rgba(137, 128, 122, 1);
+    border-radius: 360px;
+    position: absolute;
+    bottom: 50px;
+    right: 100px;
+}
+
+main section .content-5 .row-2 .imgw {
+    width: 400px;
+    position: absolute;
+    top: -100px;
+    right: 170px;
+}
+
+main section .content-6 {
+    width: 100%;
+    height: 495px;
+    background-color: rgba(229, 198, 67, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+main section .content-6 h1 {
+    font-family: face;
+    font-size: 50px;
+    color: #ffffff;
+}
+
+main section .content-6 p {
+    font-family: f;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 1);
+}
+
+main section .content-6 input {
+    width: 400px;
+    height: 60px;
+    border: none;
+    padding: 0 20px ;
+    border-radius: 10px;
+    margin-top: 50px;
+    font-family: faca;
+}
+
+main section .content-6 .content-6-input {
+    position: relative;
+}
+
+main  section .content-6 .bit {
+    background-color: black;
+    color: rgba(255, 255, 255, 1);
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    font-family: f;
+    border-radius: 8px;
+    position: absolute;
+    top: 55px;
+    right: 5px;
+}
+/* <!-- end-main --> */
+
+/* footer_strat  */
+footer {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .col_1 {
+    margin-left:80px ;
+}
+
+footer .col_1 h1 {
+    color: white;
+    font-family: face;
+    margin-bottom: 20px;
+}
+
+footer .col_1 p {
+    color: gray;
+    font-family: f;
+    margin-bottom: 20px;
+}
+
+footer .col_2 {
+    width: 700px;
+    margin: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    font-family: f;    
+}
+
+footer .col_2 p {
+    color: gray;
+    margin-bottom: 20px;
+}
+
+footer .col_2 .bag{
+    color: white;
+}
+/* footer_end */
+
+
+@media screen and (max-width:1300px) {
+    header .content .star {
+        display: none;
+    }
+    header .content .star_1 {
+        display: none;
+    }
+    header .content .star_2 {
+        display: none;
+    }
+    header .content .star_3 {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    /* <!-- start-header --> */
+    header .header_column nav img{
+        display: block;
+    }
+    header ul {
+        display: none;
+    }
+    header .content {
+        height: 680px;
+        position: relative;
+    }
+    header .content .col-2 {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0px;
+        background-size: 150%;
+        background-position: bottom right -270px;
+        z-index: 1;
+    }
+    header .content p {
+        position: relative;
+        z-index: 2;
+    }
+    header .content .bit1 {
+        position: relative;
+        z-index: 2;
+    }
+    header .content h1 {
+        font-size: 50px;
+        margin-left: 60px;
+    }
+    header .content .font_box_3 {
+        width: 300px;
+        height: 70px;
+        left: 30px; 
+        top: 230px;
+    }
+    header .content .font_box_1 {
+        width: 260px;
+        height: 70px;
+        left: 30px; 
+        top: -10px;
+    }
+    /* <!-- end-header --> */
+
+    /* <!-- start-main --> */
+    main section .content-1 {
+        margin: 50px 0 0 0;
+        height: 100px;
+    }
+
+    main section .content-2 {
+        margin: 50px 0 50px 0;
+    }
+
+    main section .content-2 .row-2 {
+        flex-direction: column;
+    }
+    main section .content-2 .row-1 {
+        left: 0px;
+    }
+    main section .content-2 .box_content_content {
+        width: 550px;
+    }
+    main section .content-2 .row-2 .width-img-3 {
+        width: 550px;
+        height: 650px;
+        margin: 60px 0 0 0;
+    }
+
+    main section .content-3 {
+        margin-bottom: 50px;
+        background:
+            url("/src/assect/image/salenow.png"),
+            linear-gradient(to right, #24220f00 40%, #e9ca48 50%);
+        background-size: cover, 100%;
+    }
+
+    main section .content-4 .content-4-1 {
+        flex-direction: column;
+        margin-bottom: 50px;
+    }
+    main section .content-4 h1 {
+        margin-bottom: 50px;
+    }
+    main section .content-4 .row-1{
+        margin-bottom: 50px;
+    }
+
+    main  section .content-5 {
+        margin-bottom: 50px;
+        height: 1095px;
+        flex-direction: column-reverse;
+    }
+    main section .content-5 .row-2 {
+        top: 200px;
+        left: 40px;
+    }
+    main section .content-6 h1 {
+        font-size: 40px;
+    }
+    /* <!-- end-main --> */
+
+    /* footer_strat  */
+    footer .col_2 {
+        position: relative;
+        width: 200px;
+        flex-direction: column; 
+    }
+    /* <!-- end-footer --> */
+}
+
+@media screen and (max-width: 600px) {
+    /* main-start */
+    main section .content-3 .star_4 {
+        display: none;
+    }
+    main section .content-3 .star_5 {
+        display: none;
+    }
+    main section .content-3 .star_6 {
+        display: none;
+    }
+    main section .content-3 .star_7 {
+        display: none;
+    }
+    main section .content-3 .font_payday {
+        width: 500px;
+        height: 100%;
+    }
+
+
+    main section .content-4 .content-4-1 .row-img .img_Trending {
+        width: 585px;
+        height: 400px;
+        background-image: url(/src/assect/image/Trending.png);
+        background-size: cover;
+        border-radius: 20px;
+    }
+
+    main section .content-4 .content-4-1 .img_All_under {
+        width: 585px;
+        height: 400px;
+        background-image: url(/src/assect/image/All_Under.png);
+        background-size: cover;
+        border-radius: 20px;
+    }
+
+    main  section .content-5 {
+        height: 1395px;
+    }
+
+    main section .content-5 .row-2 {
+        width: 580px;
+        left: -10px;
+    }
+    main section .content-5 .row-2 {
+        width: 100%;
+    }
+
+    main section .content-6 h1 {
+        font-size: 25px;
+    }
+    
+    main section .content-6 p {
+        font-size: 15px;
+    }
+
+    /* <!-- end-main --> */
+
+    /* footer_strat  */
+    footer {
+        align-items: start;
+        flex-direction: column;
+    }
+    /* <!-- end-footer --> */
+}
